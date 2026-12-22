@@ -24,3 +24,7 @@ Sol applies this skill automatically to website and UI tasks. If you describe th
 
 - Give the agent your real brand name. Otherwise it invents one.
 - Vary the pattern between projects, or all your sites will start to look alike.
+
+## Version 3
+
+Exact type and spacing values, no invented facts, no utility classes without a framework, and a visual check before handing over.
