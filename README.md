@@ -1,30 +1,39 @@
-# vibexe-disegn
+# vibexe-design
 
-Repository: github.com/BoltaboyevRahmatillo/vibexe-disegn (skill name: `vibexe-design`)
+A design skill for AI coding agents that build websites and app screens.
 
-A design skill for AI coding agents. It makes the agent pick one original visual direction per website, name the brand properly, and build real interactive components instead of a generic template.
+Ask an agent for "a site" and you usually get the same one: a gradient, three equal cards, a button that says "Get started". This skill makes the agent stop and think about the subject first. What is it, who is it for, what does its world look like, and which single thing deserves to be big? The colours, the type and the pictures follow from those answers.
 
-## What is inside
+If you already know what you want, say so. Your design always wins, and the skill only fills the gaps you left.
 
-- `SKILL.md` holds the rules: naming, visual do's and don'ts, a short decision step, nine layout patterns (A to I), and engineering standards.
+## Install
 
-## How to use it
+Copy the `vibexe-design` folder into your agent's skills folder:
 
-1. Copy the `vibexe-design` folder into your agent's skills directory (check your agent's docs for the skills folder), or paste the body of `SKILL.md` into the system prompt of any other agent.
-2. Ask for a site as usual, for example "Build a landing page for a courier service in Tashkent with a price calculator".
-3. The agent will pick one pattern, choose a surface, one type system and one accent, then build the page.
-4. To force a direction, describe it in your request ("light, editorial", "dark with amber", "pattern C"). Whatever you describe overrides the skill.
-5. Industry shortlists and a variation rule keep two projects from ending up with the same look, hosting sites included.
+```
+skills/
+  vibexe-design/
+    SKILL.md
+```
 
-## In VibexeAether Sol
+VibexeAether Sol ships with it, so there is nothing to install there.
 
-Sol applies this skill automatically to website and UI tasks. If you describe the design yourself, Sol follows your description instead.
+## Use
 
-## Notes
+Ask the way you normally would.
 
-- Give the agent your real brand name. Otherwise it invents one.
-- Vary the pattern between projects, or all your sites will start to look alike.
+> Make a site for my bakery. We open at six and sell out by noon.
 
-## Version 3
+> Restyle this admin panel, people use it all day.
 
-Exact type and spacing values, no invented facts, no utility classes without a framework, and a visual check before handing over.
+> Build this screen exactly like the screenshot.
+
+It helps to give a mood ("quiet and a little old-fashioned"), a colour you love or hate, or a page you admire.
+
+## What to expect
+
+The agent begins with a short direction you can disagree with before any code exists. Then it builds a complete page with real text and pictures, checks it on a phone and on a wide screen, and looks at a screenshot before calling it done. At the end it tells you which sample texts and numbers you still have to replace.
+
+It covers websites, shops, catalogs and portfolios, dashboards and admin panels, and phone apps, which have their own chapter on tab bars, round corners and thumbs.
+
+What changed between versions is in [CHANGELOG.md](CHANGELOG.md).
